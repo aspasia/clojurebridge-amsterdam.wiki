@@ -17,5 +17,5 @@ Some simple games we came up with are
 5. [The Game of Life](https://en.wikipedia.org/wiki/Conway's_Game_of_Life)
 6. [Hangman](https://en.wikipedia.org/wiki/Hangman_(game))
 
-The most suitable game 
+Some games are harder than others so we could prepare for a few and decide together with the participants which one is the best according to experience and preference.
 
