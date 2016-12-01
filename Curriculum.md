@@ -17,5 +17,14 @@ Some simple games we came up with are
 5. [The Game of Life](https://en.wikipedia.org/wiki/Conway's_Game_of_Life)
 6. [Hangman](https://en.wikipedia.org/wiki/Hangman_(game))
 
-Some games are harder than others so we could prepare for a few and decide together with the participants which one is the best according to experience and preference.
+Some games are harder than others so we could prepare for a few and decide together with the participants which one is the best suited according to experience and preference. In general is probably better to pick something that can be completed time to create a sense of achievement but this is not necessary. 
+
+# Future ideas
+
+* Maybe use Overtone
+* From the games created in the first session we could maybe create some prototypes that the participants can fill in instead of creating the whole thing. That's an idea in case we realise that the time is not enough or if we want to provide them with a completed solution at the end.
+* When we are more experienced with it we could take participants suggestions on what to make instead of them having to pick up from a fixed list
+* If we decide to go with web development at some point Figwheel would be a great tool to see direct results of the work done. 
+
+
 
