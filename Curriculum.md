@@ -19,6 +19,14 @@ Some simple games we came up with are
 
 Some games are harder than others so we could prepare for a few and decide together with the participants which one is the best suited according to experience and preference. In general is probably better to pick something that can be completed time to create a sense of achievement but this is not necessary. 
 
+# IDE
+
+We decided to begin by using http://nightcoders.net/. It is a web-based IDE which means that there is no installation overhead and the participants can continue working easily outside the workshop. It is actually a Clojurescript but that should not affect our workshop too much. 
+
+# Methodology
+
+We will use pair programming where tutor and participant will be switching driver and navigator roles every now and then depending on how it works better for the particular pair.
+
 # Future ideas
 
 * Maybe use Overtone
