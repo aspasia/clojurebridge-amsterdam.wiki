@@ -7,3 +7,12 @@ danny.sukdeo@gmail.com
 neha.agarwal.d@gmail.com  
 svreukema@gmail.com  
 marainimacedo@hotmail.com  
+susana@balkontactics.nl
+ana_santana_gonzalez@hotmail.com
+emailmerel@gmail.com
+nlmarijsol@gmail.com
+saarpostma@hotmail.com
+batemanvan@hotmail.com
+jacopo.laneri@gmail.com
+annapostuiterweer@gmail.com
+bishop.rose@gmail.com
